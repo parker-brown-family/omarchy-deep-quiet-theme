@@ -12,7 +12,7 @@ Intended Omarchy target: Omarchy 4 / Quattro
 
 Tested installed Omarchy version: 4.0.4-1
 
-![Deep Quiet: the bar over Brush and Quiet, a calligrapher at a desk looking out on a mountain lake](preview.png)
+![Deep Quiet: Brush and Quiet, a calligrapher at a desk looking out on a mountain lake, with the palette card in the corner](preview.png)
 
 ![Deep Quiet desktop with terminals](screenshots/desktop-terminals.png)
 
