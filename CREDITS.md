@@ -4,7 +4,7 @@ Parker Brown supplied the Deep Quiet palette and directed the theme and artwork.
 
 ## Wallpapers
 
-All four shipped PNGs are 3840 × 2160 and preserve the supplied final exports unchanged. The three paintings were made with OpenAI image generation and supplied as upscaled exports. The minimal emblem background is the supplied final PNG.
+The three PNGs are 3840 × 2160 and preserve the supplied final exports unchanged. They were made with OpenAI image generation and supplied as upscaled exports. The two JPEGs were painted with Z-Image-Turbo and enlarged.
 
 ### Brush & Quiet
 
@@ -14,15 +14,21 @@ All four shipped PNGs are 3840 × 2160 and preserve the supplied final exports u
 
 ### High Country
 
-- File: [backgrounds/02-high-country.png](backgrounds/02-high-country.png).
+- File: [backgrounds/05-high-country.png](backgrounds/05-high-country.png).
 - Creator and source: Parker Brown, art direction; supplied final export `DEEP_QUIET_Elk_4K (1).png`, created with OpenAI image generation.
 - License and permission: [MIT](LICENSE), Copyright (c) 2026 Parker Brown. Parker supplied the final artwork and explicitly authorized community redistribution.
 
-### Omarchy Emblem
+### Moonlit Lake
 
-- File: [backgrounds/03-omarchy.png](backgrounds/03-omarchy.png).
-- Creator and source: Parker Brown, art direction; supplied final export `DEEP_QUIET_Omarchy_4K (1).png`, showing a pale blue square emblem and the serial `O-MACHI-042` on warm brown.
-- License and permission: [MIT](LICENSE), Copyright (c) 2026 Parker Brown. Parker supplied the final artwork and explicitly authorized community redistribution.
+- File: [backgrounds/02-moonlit-lake.jpg](backgrounds/02-moonlit-lake.jpg).
+- Creator and source: Parker Brown, art direction; painted with Z-Image-Turbo, an open image model, at 2048 × 1280 and enlarged.
+- License: [MIT](LICENSE), Copyright (c) 2026 Parker Brown.
+
+### Snow Pine
+
+- File: [backgrounds/03-snow-pine.jpg](backgrounds/03-snow-pine.jpg).
+- Creator and source: Parker Brown, art direction; painted with Z-Image-Turbo, an open image model, at 2048 × 1280 and enlarged.
+- License: [MIT](LICENSE), Copyright (c) 2026 Parker Brown.
 
 ### Silent Work
 

@@ -4,7 +4,7 @@
 <img alt="Target: Omarchy 4 Quattro" height="20" src="https://img.shields.io/badge/target-Omarchy%204%20Quattro-8FBEB7">
 <img alt="Status: release" height="20" src="https://img.shields.io/badge/status-release-A1C57F">
 
-A dark Omarchy theme by Parker Brown, with a forest background, ivory text, jade accents and four wallpapers.
+A dark Omarchy theme by Parker Brown, with a forest background, ivory text, jade accents and five wallpapers.
 
 Status: release
 
@@ -32,7 +32,7 @@ To roll back, select your previous theme and background. Switch away from Deep Q
 
 ## Artwork and License
 
-The four wallpapers are 3840 × 2160 PNGs: three paintings supplied as upscaled exports and a minimal emblem background. See [artwork sources and permissions](CREDITS.md).
+There are five wallpapers. Three are 3840 × 2160 paintings supplied as upscaled exports. The moonlit lake and the snow pine are 3840 × 2400, enlarged from 2048 × 1280. See [artwork sources and permissions](CREDITS.md).
 
 Original theme configuration and supplied original artwork use the [MIT license](LICENSE). The [upstream Omarchy MIT notice](LICENSE-OMARCHY) is retained.
 
