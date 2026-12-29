@@ -18,6 +18,10 @@ Tested installed Omarchy version: 4.0.4-1
 
 Both are real desktop captures: the first on Omarchy 4.6.1-1 with Hyprland 0.57.2, the second on Omarchy 4.0.4-1 with Hyprland 0.56.2.
 
+![Paper clouds slide slowly over the mountains while the calligrapher sits still](https://raw.githubusercontent.com/parker-brown-family/omarchy-deep-quiet-theme/6e24f628ce8353538f86c7b16a23aa68859c26d1/film-1.webp)
+
+Brush & Quiet opens with this film: the paper clouds slide into place and the mist creeps along the mountains.
+
 ## Install
 
 Back up local theme changes and record your current theme and background. This command applies Deep Quiet and can replace an existing installed copy:
