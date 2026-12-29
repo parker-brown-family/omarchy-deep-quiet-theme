@@ -12,11 +12,11 @@ Intended Omarchy target: Omarchy 4 / Quattro
 
 Tested installed Omarchy version: 4.0.4-1
 
-![Deep Quiet: Brush and Quiet, a calligrapher at a desk looking out on a mountain lake, with the palette card in the corner](preview.png)
+![Deep Quiet: Brush and Quiet, a calligrapher at a desk looking out on a mountain lake, with a small Terminal Delight window, the palette card and a system monitor in forest green and jade](preview.png)
 
 ![Deep Quiet desktop with terminals](screenshots/desktop-terminals.png)
 
-Real desktop captures on Omarchy 4.0.4-1 with Hyprland 0.56.2.
+Both are real desktop captures: the first on Omarchy 4.6.1-1 with Hyprland 0.57.2, the second on Omarchy 4.0.4-1 with Hyprland 0.56.2.
 
 ## Install
 
