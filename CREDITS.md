@@ -12,6 +12,12 @@ The three PNGs are 3840 × 2160 and preserve the supplied final exports unchange
 - Creator and source: Parker Brown, art direction; supplied final export `DEEP_QUIET_Fuji_4K (1).png`, created with OpenAI image generation.
 - License and permission: [MIT](LICENSE), Copyright (c) 2026 Parker Brown. Parker supplied the final artwork and explicitly authorized community redistribution.
 
+### Brush & Quiet, the intro film
+
+- File: [backgrounds/intros/01-brush-and-quiet.mp4](backgrounds/intros/01-brush-and-quiet.mp4).
+- Creator and source: Parker Brown, art direction; filmed from the Brush & Quiet wallpaper with Wan 2.2, an open video model, and finished by hand. It has no sound.
+- License: [MIT](LICENSE), Copyright (c) 2026 Parker Brown.
+
 ### High Country
 
 - File: [backgrounds/05-high-country.png](backgrounds/05-high-country.png).
