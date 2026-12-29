@@ -15,7 +15,7 @@ The three PNGs are 3840 × 2160 and preserve the supplied final exports unchange
 ### Brush & Quiet, the intro film
 
 - File: [backgrounds/intros/01-brush-and-quiet.mp4](backgrounds/intros/01-brush-and-quiet.mp4).
-- Creator and source: Parker Brown, art direction; filmed from the Brush & Quiet wallpaper with Wan 2.2, an open video model, and finished by hand. It has no sound.
+- Creator and source: Parker Brown, art direction; made from the Brush & Quiet wallpaper itself, cut into paper layers and moved by a script. No video model was used. It has no sound.
 - License: [MIT](LICENSE), Copyright (c) 2026 Parker Brown.
 
 ### High Country
